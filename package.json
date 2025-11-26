@@ -1,0 +1,32 @@
+{
+  "name": "social-frontend-final",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.10.1",
+    "axios": "1.4.0",
+    "emoji-picker-react": "^4.15.1",
+    "formik": "2.4.2",
+    "framer-motion": "^10.12.16",
+    "next": "13.4.7",
+    "next-themes": "^0.2.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-easy-crop": "^5.5.5",
+    "react-icons": "^5.5.0",
+    "react-redux": "^9.2.0",
+    "redux-persist": "^6.0.0",
+    "socket.io-client": "4.7.2",
+    "yup": "1.2.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.14",
+    "postcss": "8.4.21",
+    "tailwindcss": "3.4.8"
+  }
+}

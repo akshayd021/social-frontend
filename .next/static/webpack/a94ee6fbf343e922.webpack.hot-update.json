@@ -1,0 +1,1 @@
+{"c":["webpack"],"r":["pages/profile/[username]"],"m":["./components/FollowersModal.js","./components/FollowingModal.js","./node_modules/next/dist/build/webpack/loaders/next-client-pages-loader.js?absolutePagePath=%2FUsers%2Fmacbookair%2FDownloads%2Ffrontend_extracted%2Fpages%2Fprofile%2F%5Busername%5D.js&page=%2Fprofile%2F%5Busername%5D!","./pages/profile/[username].js"]}

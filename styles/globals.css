@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #3b4052;
+  --surface: #0f1724;
+  --primary: #60a5fa;
+  --accent: #7c3aed;
+  --muted: #94a3b8;
+}
+
+body {
+  background-color: var(--bg);
+  color: #0b0e13;
+}
+
+/* small helpers */
+.bg-surface {
+  background-color: var(--surface);
+}
+.bg-primary {
+  background-color: var(--primary);
+}
+.text-primary {
+  color: var(--primary);
+}
+.text-accent {
+  color: var(--accent);
+}
+
+/* UI helpers added by automation */
+.card {
+  @apply bg-surface text-white rounded-lg shadow-md p-4;
+}
+.btn-primary {
+  @apply bg-primary text-black font-semibold py-2 px-4 rounded;
+}
+.link-muted {
+  @apply text-muted hover:text-primary;
+}
+.avatar {
+  @apply rounded-full border-2 border-transparent;
+}
